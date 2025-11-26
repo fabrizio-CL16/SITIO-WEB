@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YUMMI REPOSTERIA</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="#">INICIO</a>
+      <a href="#productos">PRODUCTOS</a>
+      <a href="#contacto">CONTACTOS</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="productos" class="productos-container">
+      <!-- Aquí van los productos -->
+      <div class="producto" data-id="1">
+        <img src="tortacumple.jpeg" alt="Torta clásica de crema" />
+        <h3>¡TORTA DE CUMPLEAÑOS!</h3>
+        <p>DISEÑADAS EN BASE A LOS GUSTOS DEL CLIENTE.</p>
+        <p class="precio">$30.000</p>
+        <button class="btn-agregar">mandar al carrito</button>
+      </div>
+      <div class="producto" data-id="2">
+        <img src="brownie.jpeg" alt="Torta de chocolate" />
+        <h3>¡BROWNIE DE CHOCOLATE!</h3>
+        <p>TORTA EMBLEMATICA DE YUMMI REPOSTERIA.</p>
+        <p class="precio">$1800 la porcion</p>
+        <button class="btn-agregar">mandar al carrito</button>
+      </div>
+      <div class="producto" data-id="3">
+        <img src="lemon.jpeg" alt="Torta cumpleaños" />
+        <h3>¡LEMON PIE!</h3>
+        <p>UNA TORTA QUE REFLEJA NUESTRA DULZURA</p>
+        <p class="precio">$1800 la porcion</p>
+        <button class="btn-agregar">mandar al carrito</button>
+      </div>
+      <div class="producto" data-id="4">
+        <img src="chocotorta.jpeg" alt="Torta blanca" />
+        <h3>¡CHOCOTORTA!</h3>
+        <p>TORTA DE CHOCOLINAS LA FAVORITA DE LOS NIÑOS</p>
+        <p class="precio">$1800 la porcion</p>
+        <button class="btn-agregar">mandar al carrito</button>
+      </div>
+      <div class="producto" data-id="5">
+        <img src="Copia de path3.png" alt="Torta simple" />
+        <h3>NUESTRO LOGO</h3>
+        <p>GRACIAS POR TU COMPRA</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="carrito" class="carrito">
+    <h4>Carrito</h4>
+    <ul id="lista-carrito"></ul>
+    <p>Total: <span id="total">$0</span></p>
+  </div>
+
+  <footer id="contacto">
+    <p>INSTAGRAM: yummi_reposteria</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
